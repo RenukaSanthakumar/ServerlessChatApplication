@@ -1,6 +1,10 @@
 # ServerlessChatAPI
 Real-Time Serverless Chat Application using AWS Lambda, API Gateway, and DynamoDB.
 
+## Live demo
+
+**[View the website](https://serverless-chat-application-tawny.vercel.app/)**
+
 # Real-Time Chat Application Using AWS
 
 ## Overview
