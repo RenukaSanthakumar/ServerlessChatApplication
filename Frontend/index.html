@@ -1,11 +1,114 @@
-<!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#f5f7fb"><meta name="description" content="A lightweight real-time chat experience powered by a serverless AWS backend."><title>Relay — Serverless Chat</title><link rel="stylesheet" href="style.css"></head>
-<body><main class="app-shell"><aside class="sidebar" aria-label="Chat navigation">
-<div class="brand" aria-label="Relay"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>relay<span class="brand-period">.</span></span></div>
-<div class="workspace-label">WORKSPACE</div><div class="workspace-switcher" aria-label="Workspace"><span class="workspace-icon">R</span><span class="workspace-copy"><strong>Relay workspace</strong><small>Workspace</small></span></div>
-<div class="section-heading"><span>MESSAGES</span></div><div class="conversation active" aria-current="page"><span class="conversation-avatar">#</span><span class="conversation-copy"><strong>general</strong><small>Start a conversation</small></span></div>
-<div class="sidebar-footer"><div class="profile-avatar" aria-hidden="true">Y</div><div class="profile-copy"><strong>You</strong><small>Personal account</small></div></div></aside>
-<section class="chat-panel" aria-label="General chat"><header class="chat-header"><div class="channel-title"><span class="channel-hash">#</span><div><h1>general</h1><p>A place for the team to connect</p></div></div><div class="header-actions"><span class="connection-pill" id="connection-pill"><span class="status-dot"></span><span id="connection-label">Preview mode</span></span></div></header>
-<div class="connection-notice preview-notice" id="connection-notice" role="status"><span class="notice-icon" aria-hidden="true">↗</span><div><strong>Preview mode</strong><p>You can try the interface here. Preview messages stay in this browser; connect your API Gateway WebSocket URL in <code>Frontend/app.js</code> for live chat.</p></div></div>
-<div class="messages" id="chat" aria-live="polite" aria-label="Messages"><div class="welcome-card" id="welcome-card"><div class="welcome-icon" aria-hidden="true">#</div><p class="eyebrow">YOUR SPACE TO TALK</p><h2>Welcome to #general</h2><p>This is the beginning of the conversation. Once the WebSocket backend is connected, messages will appear here in real time.</p></div></div>
-<form class="composer" id="composer"><label class="sr-only" for="message">Write a message</label><input id="message" type="text" placeholder="Write a message…" autocomplete="off" maxlength="2000"><span class="composer-hint">Enter to send</span><button id="send-button" type="submit" aria-label="Send message"><span>Send</span><span aria-hidden="true">↗</span></button></form><div class="toast" id="toast" role="status" aria-live="polite"></div><footer class="panel-footer"><span>Preview messages stay in this browser; live chat uses your AWS WebSocket API.</span><span>Powered by AWS serverless</span></footer></section></main><script src="app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RealTime Chat</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="chat-container">
+
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <div class="profile">
+            <div class="avatar">
+                R
+            </div>
+
+            <div>
+                <h3>My Account</h3>
+                <span class="online">
+                    ● Online
+                </span>
+            </div>
+
+        </div>
+
+        <h4>Users</h4>
+
+
+        <div class="user active">
+
+            <div class="avatar small">
+                U
+            </div>
+
+            <div>
+                <p>User 2</p>
+                <span>Active now</span>
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- Chat Section -->
+
+
+    <div class="chat-section">
+
+
+        <div class="chat-header">
+
+            <div class="avatar small">
+                U
+            </div>
+
+            <div>
+
+                <h3>User 2</h3>
+
+                <span class="online">
+                    ● Online
+                </span>
+
+            </div>
+
+
+        </div>
+
+
+        <div id="chat" class="messages">
+
+        </div>
+
+
+        <div class="input-area">
+
+
+            <input 
+                id="message"
+                type="text"
+                placeholder="Type a message..."
+            >
+
+            <button onclick="sendMessage()">
+
+                Send
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
