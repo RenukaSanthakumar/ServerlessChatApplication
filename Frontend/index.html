@@ -24,7 +24,7 @@
       <div class="messages" id="chat" aria-live="polite" aria-label="Messages"><div class="welcome-card" id="welcome-card"><div class="welcome-icon" aria-hidden="true">#</div><p class="eyebrow">YOUR SPACE TO TALK</p><h2>Welcome to #general</h2><p>This is the beginning of the conversation. Once the WebSocket backend is connected, messages will appear here in real time.</p></div></div>
       <form class="composer" id="composer"><label class="sr-only" for="message">Write a message</label><input id="message" type="text" placeholder="Write a message…" autocomplete="off" maxlength="2000"><span class="composer-hint">Enter to send</span><button id="send-button" type="submit" aria-label="Send message"><span>Send</span><span aria-hidden="true">↗</span></button></form>
       <div class="toast" id="toast" role="status" aria-live="polite"></div>
-      <footer class="panel-footer"><span>Messages are delivered over an encrypted WebSocket connection.</span><span>Powered by AWS serverless</span></footer>
+      <footer class="panel-footer"><span>Preview messages stay in this browser; live chat uses your AWS WebSocket API.</span><span>Powered by AWS serverless</span></footer>
     </section>
   </main>
   <script src="app.js"></script>
